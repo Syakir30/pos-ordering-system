@@ -1,0 +1,205 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+/* BODY BACKGROUND */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #222;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("images/kitchen-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* FOOD SECTION */
+.food-section {
+    padding: 40px 320px 40px 40px;
+    max-width: 1400px;
+    margin: auto;
+
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(4px);
+    border-radius: 18px;
+}
+
+/* FOOD GROUP */
+.food-group {
+    margin-bottom: 30px;
+    background: rgba(255,255,255,0.96);
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    overflow: hidden;
+}
+
+/* HEADER */
+.food-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 22px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #111, #333);
+    color: #fff;
+}
+
+.food-header h2 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.food-header span {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.toggle-icon {
+    margin-left: auto;
+    font-size: 26px;
+}
+
+/* CONTENT */
+.food-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+    background: #fafafa;
+}
+
+/* GRID */
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 22px;
+    padding: 22px;
+}
+
+/* FOOD ITEM */
+.food-item {
+    background: #fff;
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.food-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.food-item img {
+    width: 100%;
+    max-width: 120px;
+    margin-bottom: 10px;
+}
+
+.food-item p {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+/* ADD BUTTON */
+.add-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #000;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #333;
+}
+
+/* CART */
+.cart {
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    width: 280px;
+    height: calc(100vh - 40px);
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    z-index: 999;
+}
+
+.cart h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+/* CART LIST */
+.cart ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.cart li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* TOTAL */
+.cart p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+/* INPUTS */
+.cart input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* SUBMIT */
+.cart button {
+    padding: 12px;
+    background: #000;
+    color: #fff;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.cart button:hover {
+    background: #222;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .food-section {
+        padding: 20px;
+    }
+
+    .cart {
+        position: static;
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+}

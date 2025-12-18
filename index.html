@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>POS Ordering System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- FOOD SECTION -->
+<section class="food-section">
+
+    <!-- COOKIES -->
+    <div class="food-group">
+        <div class="food-header">
+            <h2>COOKIES</h2>
+            <span>selection</span>
+            <div class="toggle-icon">+</div>
+        </div>
+        <div class="food-content">
+            <div class="food-grid">
+
+                <div class="food-item" data-name="Almond Crasis" data-price="6">
+                    <img src="images/almond-crasis.png">
+                    <p>Almond Crasis<br>RM6</p>
+                    <button class="add-btn">Add</button>
+                </div>
+
+                <div class="food-item" data-name="Brown Sugar" data-price="5">
+                    <img src="images/brown-sugar.png">
+                    <p>Brown Sugar<br>RM5</p>
+                    <button class="add-btn">Add</button>
+                </div>
+
+                <div class="food-item" data-name="Cheese Baton" data-price="7">
+                    <img src="images/cheese-baton.png">
+                    <p>Cheese Baton<br>RM7</p>
+                    <button class="add-btn">Add</button>
+                </div>
+
+                <div class="food-item" data-name="Chocolate Chips" data-price="6">
+                    <img src="images/chocolate-chips.png">
+                    <p>Chocolate Chips<br>RM6</p>
+                    <button class="add-btn">Add</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- TRADITIONAL -->
+    <div class="food-group">
+        <div class="food-header">
+            <h2>TRADITIONAL</h2>
+            <span>selection</span>
+            <div class="toggle-icon">+</div>
+        </div>
+        <div class="food-content">
+            <div class="food-grid">
+
+                <div class="food-item" data-name="Nasi Lemak" data-price="8">
+                    <img src="images/nasi_lemak.png">
+                    <p>Nasi Lemak<br>RM8</p>
+                    <button class="add-btn">Add</button>
+                </div>
+
+                <div class="food-item" data-name="Mee Goreng" data-price="7">
+                    <img src="images/mee_goreng.png">
+                    <p>Mee Goreng<br>RM7</p>
+                    <button class="add-btn">Add</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- DRINKS -->
+    <div class="food-group">
+        <div class="food-header">
+            <h2>DRINKS</h2>
+            <span>selection</span>
+            <div class="toggle-icon">+</div>
+        </div>
+        <div class="food-content">
+            <div class="food-grid">
+
+                <div class="food-item" data-name="Lemon Tea" data-price="4">
+                    <img src="images/lemon-tea.png">
+                    <p>Lemon Tea<br>RM4</p>
+                    <button class="add-btn">Add</button>
+                </div>
+
+                <div class="food-item" data-name="Coffee" data-price="5">
+                    <img src="images/coffee.png">
+                    <p>Coffee<br>RM5</p>
+                    <button class="add-btn">Add</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- CART -->
+<div class="cart">
+    <h3>🛒 Cart</h3>
+    <ul id="cart"></ul>
+    <p><strong>Total: RM <span id="total">0</span></strong></p>
+
+    <input id="name" placeholder="Customer Name">
+    <input id="phone" placeholder="Phone Number">
+
+    <button onclick="submitOrder()">Submit Order</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
